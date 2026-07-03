@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no">
+<title>The Quiz Almanac</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="room">
+
+  <header class="masthead">
+    <span class="masthead-mark">&#8231;</span>
+    <h1>The Quiz Almanac</h1>
+    <span class="masthead-mark">&#8231;</span>
+  </header>
+
+  <div class="stage">
+    <button class="turn turn-prev" id="prevBtn" aria-label="Previous page">&#10094;</button>
+
+    <div class="book" id="book" role="group" aria-label="Flipbook"></div>
+
+    <button class="turn turn-next" id="nextBtn" aria-label="Next page">&#10095;</button>
+  </div>
+
+  <footer class="deck">
+    <div class="deck-track" id="deckTrack"></div>
+    <div class="deck-label"><span id="pageLabel">1 / 1</span></div>
+  </footer>
+
+</div>
+
+<script src="js/pages.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
